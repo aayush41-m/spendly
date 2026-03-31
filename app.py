@@ -7,6 +7,11 @@ app = Flask(__name__)
 # Routes                                                              #
 # ------------------------------------------------------------------ #
 
+@app.route("/terms")
+def terms():
+    return render_template("terms.html")
+
+
 @app.route("/")
 def landing():
     return render_template("landing.html")
